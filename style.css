@@ -1,0 +1,295 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   
+}
+
+body,html {
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+nav{
+    padding-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 2px;
+    position: relative;
+    height: 10%;
+    width: 100%;
+}
+
+nav .image{
+    display: flex;
+    align-items: center;
+    padding-top: 20px;
+    gap: 2px;
+    position: absolute;
+    top: 6%;
+    left: 2%;
+}
+nav .image img{
+    height: 100px;
+}
+
+nav .image h1{
+    font-size: 40px;
+    font-weight: 500;
+    color: white;
+}
+
+nav .tabs{
+    display: flex;
+    gap: 60px;
+}
+nav .tabs:hover{
+    cursor: pointer;
+
+}
+nav .tabs #home:hover{
+    font-size: 40px;
+    text-underline-offset: 10px;
+    letter-spacing: 2px;
+    text-decoration: underline 3px solid white;
+}
+nav .tabs #aboutus:hover{
+    font-size: 40px;
+    text-underline-offset: 10px;
+    letter-spacing: 2px;
+    text-decoration: underline 3px solid white;
+}
+nav .tabs #blogs:hover{
+    font-size: 40px;
+    text-underline-offset: 10px;
+    letter-spacing: 2px;
+    text-decoration: underline 3px solid white;
+}
+nav .tabs #contactus:hover{
+    font-size: 40px;
+    text-underline-offset: 10px;
+    letter-spacing: 2px;
+    text-decoration: underline 3px solid white;
+}
+nav .tabs h1{
+    text-underline-offset: 1px;
+    color: white;
+    font-size: 35px;
+    font-weight: 400;
+    transition: all 1s ease-in-out;
+}
+nav button{
+    position: absolute;
+    background-color: rgb(19,19,19);
+    color: white;
+    font-size: 22px;
+    padding: 20px 30px;
+    border-radius: 20px;
+    right: 3%;
+    border: none;
+    transition: all 1s ease-in-out;
+}
+
+nav button:hover{
+    font-size: 25px;
+    cursor: pointer;
+}
+
+nav button:focus{
+    background-color: rgb(252,71,9);
+    animation: Jump-Maro 1s ease-in-out;
+}
+
+@keyframes Jump-Maro{
+    0%{
+        transform: scale(1);
+    }
+    50%{
+        transform: scale(.85);
+    }
+    100%{
+        transform: scale(1);
+    }
+}
+
+main{
+    position: relative;
+    height: 90%;
+    width: 100%;
+
+}
+main h1{
+    white-space: nowrap;
+    position: absolute;
+    top: 20%;
+    left: 50%;
+    transform: translate(-50% , -50%);
+    font-size: 300px;
+    font-weight: 500;
+    color: white;
+    letter-spacing: 4px;
+}
+main section{
+    position: absolute;
+    display: flex;
+    top: 45%;
+    left: 50%;
+    transform: translate(-50% , -50%);
+    gap: 20px;
+    letter-spacing: 1px;
+    font-size: 30px;
+}
+
+main section button:hover{
+    cursor: pointer;
+}
+
+main section button{
+    transition: all 1s ease-in-out;
+    color: white;
+    border: none;
+    border-radius: 100px;
+    padding: 20px 40px;
+    font-size: 50px;
+    background-color: rgb(20,20,20);
+}
+
+main section #all:hover{
+    letter-spacing: 4px;
+}
+main section #tech:hover{
+    letter-spacing: 4px;
+}
+main section #saas:hover{
+    letter-spacing: 4px;
+}
+main section #marketing:hover{
+    letter-spacing: 4px;
+}
+
+main section #all:focus{
+    background-color: rgb(252,71,9);
+}
+main section #tech:focus{
+    background-color: rgb(252,71,9);
+}
+main section #saas:focus{
+    background-color: rgb(252,71,9);
+}
+main section #marketing:focus{
+    background-color: rgb(252,71,9);
+}
+main section #all:focus{
+    animation: Jump-Maro 1s ease-in-out;
+}
+main section #tech:focus{
+    animation: Jump-Maro 1s ease-in-out;
+}
+main section #saas:focus{
+    animation: Jump-Maro 1s ease-in-out;
+}
+main section #marketing:focus{
+    animation: Jump-Maro 1s ease-in-out;
+}
+main .container{
+    padding-top:300px ;
+    height: 150%;
+    width: 100%;
+    display: flex;
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    align-items: flex-end;
+}
+body::-webkit-scrollbar{
+    display: none;
+}
+main .container .box{
+    border-radius: 30px;
+    height: 80%;
+    width: 30%;
+    margin-bottom: 2%;
+    background-color: rgb(13,13,13);
+}
+main .container .box .img{
+    height: 60%;
+    width: 100%;
+    background-image: url('./IMG/iMG/Drink.png');
+    border-radius: 30px;
+    background-size: cover;
+    background-position: center;
+}
+main .container .box .img2{
+    height: 60%;
+    width: 100%;
+    background-image: url('./IMG/iMG/Chair.png');
+    border-radius: 30px;
+    background-size: cover;
+    background-position: center;
+}
+main .container .box .img3{
+    height: 60%;
+    width: 100%;
+    background-image: url('./IMG/iMG/CAT.png');
+    border-radius: 30px;
+    background-size: cover;
+    background-position: center;
+}
+
+.box .textme{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    color: white;
+}
+
+.box .textme .up{
+    background-color: rgb(89,31,9);
+    padding-top:6px;
+    padding-left:14px;
+    padding-bottom:6px;
+    width: 19%;
+    border-radius: 40px;
+    font-weight: 400;
+    font-size: 55px;
+    margin-top: 3%;
+    margin-left: 4%;
+}
+.box .textme #upp{
+    background-color: rgb(89,31,9);
+    padding:10px 14px;
+    width: 40%;
+    border-radius: 50px;
+    font-weight: 400;
+    margin-top: 3%;
+    margin-left: 3%;
+}
+
+.box .textme #up{
+    background-color: rgb(89,31,9);
+    padding:8px 14px;
+    width: 28%;
+    border-radius: 20px;
+    font-weight: 400;
+    margin-top: 3%;
+    margin-left: 3%;
+}
+
+.box .textme .Heading{
+    margin-left: 5%;
+    font-weight: 400;
+    font-size: 60px;
+}
+.box .textme .date{
+    font-weight: 400;
+    font-size: 30px;
+    opacity: 60%;
+    position: absolute;
+    top: 120%;
+    left: 5%;
+}
+
